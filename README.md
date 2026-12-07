@@ -394,6 +394,7 @@ Community-maintained plugin marketplaces you can add to access additional plugin
 | Marketplace | Description | Install |
 |-------------|-------------|---------|
 | [ykdojo/claude-code-tips](https://github.com/ykdojo/claude-code-tips?tab=readme-ov-file#install-the-dx-plugin) | dx plugin: GitHub Actions analysis (`/gha`), conversation cloning (`/clone`, `/half-clone`), context handoffs (`/handoff`), Reddit fetching (`/reddit-fetch`) | `claude plugin marketplace add ykdojo/claude-code-tips` then `claude plugin install dx@ykdojo` |
+| [khaledkamara/attritect-ai-kit](https://github.com/khaledkamara/attritect-ai-kit) | attritect plugin: 7 skills for building .NET 10 CRUD apps on Attritect: pages, lookups, business rules, security and multi-tenancy, Arabic/English translations, installing into an existing project | `claude plugin marketplace add khaledkamara/attritect-ai-kit` then `claude plugin install attritect@attritect` |
 
 
 ### Skills & Frameworks
